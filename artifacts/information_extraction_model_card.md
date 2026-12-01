@@ -9,7 +9,7 @@
 | źródło | Hugging Face |
 | wersja | pełna precyzja, bez kwantyzacji; `pipeline("ner", aggregation_strategy="simple")` |
 | próg pewności | 0.50 (wybrany na DEV) |
-| licencja | do uzupełnienia z karty modelu na Hugging Face |
+| licencja | CC BY 4.0 (model `pczarnik/herbert-base-ner` i model bazowy `allegro/herbert-base-cased`) |
 
 Format zwracanych encji:
 
@@ -64,27 +64,27 @@ Błędy granic: 1.
 
 ## Koszt
 
-- Średni czas: 5.6 ms na dokument (pomiar na GPU, bez pierwszego wywołania).
+- Średni czas: 5.5 ms na dokument (pomiar na GPU, bez pierwszego wywołania). To pojedynczy pomiar na 20 krótkich zdaniach, więc wartość jest orientacyjna. Porównania z regułami i spaCy (liczonymi na CPU) pokazują rząd wielkości, a nie dokładne proporcje.
 - Wymagania: biblioteki `transformers` i `torch`, pobranie modelu ok. 0.5 GB.
 
 ## Błędy
 
 Wszystkie 4 błędy modelu na TEST trafiły do analizy 12 przypadków:
-- `FN_MISSED` (3): pominięte jednowyrazowe nazwy firm: „Google”, „Samsung”, „OpenAI”;
+- `FN_MISSED` (3): pominięte nazwy firm „Google”, „Samsung”, „OpenAI”. Wszystkie są jednowyrazowe i anglojęzyczne, a dwie stoją na początku zdania, więc przy trzech przypadkach nie da się rozstrzygnąć, która z tych cech jest przyczyną;
 - `BOUNDARY` (1): „Mimo” zamiast „Mimo Wszystko”.
 
 Wszystkie błędy dotyczą klasy `ORG`. Model nie zwrócił żadnej encji z błędną klasą.
 
 ## Zastosowanie
 
-Rekomendowany do anonimizacji danych osobowych: PER F1 = 1.000, czyli wszystkie 13 osób w TEST zostało znalezionych bez błędów.
+Rekomendowany do anonimizacji danych osobowych: PER recall = 1.000 (PER F1 też 1.000), czyli wszystkie 13 osób w TEST zostało znalezionych bez błędów. spaCy ma wyższe exact F1 (0.961 wobec 0.950), ale PER F1 0.923. Przy 13 osobach ta różnica wynika z jednej osoby, więc przewaga HerBERT-a w PER nie jest pewna.
 
 Inne podejście należy wybrać, gdy:
-- trzeba szybko oznaczać znane organizacje i lokalizacje w dużym strumieniu tekstu: reguły ze słownikiem (0.016 ms na dokument, LOC F1 0.970);
+- trzeba szybko oznaczać znane organizacje i lokalizacje w dużym strumieniu tekstu: reguły ze słownikiem (0.016 ms na dokument na CPU, LOC F1 0.970);
 - schemat encji często się zmienia: LLM (zmiana promptu zamiast ponownego trenowania, 100% poprawnego JSON-a, exact F1 0.902).
 
 ## Ograniczenia
 
 - **Zbiór:** TEST ma tylko 20 dokumentów i 52 encje, w tym 13 osób. Zdania są krótkie, mają po jednym fakcie i dotyczą znanych osób i instytucji. Model uczył się na Wikipedii, więc wyniki mogą być zawyżone względem tekstów z innych dziedzin.
 - **Metryki:** przy tak małym zbiorze przedział ufności exact F1 jest szeroki ([0.902, 0.990]) i nakłada się z przedziałami spaCy i LLM. Relaxed liczy jako trafienie także uciętą encję („Mimo”), co w anonimizacji oznaczałoby częściowe ujawnienie danych.
-- **System:** dominującym błędem są pominięcia, które w anonimizacji oznaczają wyciek danych; w TEST dotyczyły tylko organizacji, ale PER F1 = 1.000 opiera się na 13 osobach. Podniesienie progu do 0.90 obniża recall z 0.948 do 0.883 (DEV + TEST).
+- **System:** dominującym błędem są pominięcia, które w anonimizacji oznaczają wyciek danych. W TEST dotyczyły tylko organizacji, ale PER F1 = 1.000 opiera się na 13 osobach. Podniesienie progu do 0.90 obniża recall z 0.948 do 0.883 (DEV + TEST).
