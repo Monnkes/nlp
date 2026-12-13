@@ -1,0 +1,144 @@
+{"model":"gemma3:1b","variant":"literal","case":0,"field":"person","pred":"Marii Skłodowskiej-Curie","gold":"Marii Skłodowskiej-Curie","ok":true,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":0,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":0,"field":"location","pred":"Paryż","gold":"Paryżu","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":1,"field":"person","pred":"Adam Małysz","gold":"Adam Małysz","ok":true,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":1,"field":"organization","pred":"Polski Związek Narciarski","gold":"Polskiego Związku Narciarskiego","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":1,"field":"location","pred":"Do Gdańska","gold":"Gdańska","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":2,"field":"person","pred":"Prezes Orlenu","gold":null,"ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":2,"field":"organization","pred":"Orlen","gold":"Orlenu","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":2,"field":"location","pred":"Płock","gold":"Płocku","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":3,"field":"person","pred":"Janusz Gajos","gold":"Januszowi Gajosowi","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":3,"field":"organization","pred":"Teatr Narodowy","gold":"Teatrze Narodowym","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":3,"field":"location","pred":"Warszawa","gold":"Warszawie","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":4,"field":"person","pred":"przedstawiciele","gold":null,"ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":4,"field":"organization","pred":"Polskie Kolei Państwowe","gold":"Polskich Kolei Państwowych","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":4,"field":"location","pred":"Zielona Góra","gold":"Zielonej Górze","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":5,"field":"person","pred":"Roberta Lewandowski","gold":"Roberta Lewandowskiego","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":5,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":5,"field":"location","pred":"Kielce","gold":"Kielc","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":6,"field":"person","pred":"Anna Kowalska","gold":"Annę Kowalską","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":6,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":6,"field":"location","pred":"Zakopane","gold":"Zakopanego","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":7,"field":"person","pred":"Delegacja Uniwersytetu Marii Curie-Skłodowskiej","gold":null,"ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":7,"field":"organization","pred":"Uniwersytet Marii Curie-Skłodowskiej","gold":"Uniwersytetu Marii Curie-Skłodowskiej","ok":false,"error_type":null}
+{"model":"gemma3:1b","variant":"literal","case":7,"field":"location","pred":"Katowice","gold":"Katowice","ok":true,"error_type":null}
+{"model":"gemma3:1b","variant":"lemma","case":0,"field":"person","pred":"Marii Skłodowskiej-Curie","gold":"Maria Skłodowska-Curie","ok":false,"error_type":"COPIED_INFLECTED"}
+{"model":"gemma3:1b","variant":"lemma","case":0,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":0,"field":"location","pred":"Paryż","gold":"Paryż","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":1,"field":"person","pred":"Adam Małysz","gold":"Adam Małysz","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":1,"field":"organization","pred":"Polski Związek Narciarski","gold":"Polski Związek Narciarski","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":1,"field":"location","pred":"Do Gdańska","gold":"Gdańsk","ok":false,"error_type":"WRONG_FORM"}
+{"model":"gemma3:1b","variant":"lemma","case":2,"field":"person","pred":"Prezes","gold":null,"ok":false,"error_type":"HALLUCINATION"}
+{"model":"gemma3:1b","variant":"lemma","case":2,"field":"organization","pred":"Orlen","gold":"Orlen","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":2,"field":"location","pred":"Płock","gold":"Płock","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":3,"field":"person","pred":"Janusz Gajos","gold":"Janusz Gajos","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":3,"field":"organization","pred":"Teatr Narodowy","gold":"Teatr Narodowy","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":3,"field":"location","pred":"Warszawa","gold":"Warszawa","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":4,"field":"person","pred":"przedstawiciele","gold":null,"ok":false,"error_type":"HALLUCINATION"}
+{"model":"gemma3:1b","variant":"lemma","case":4,"field":"organization","pred":"Polskie Kolei Państwowe","gold":"Polskie Koleje Państwowe","ok":false,"error_type":"WRONG_FORM"}
+{"model":"gemma3:1b","variant":"lemma","case":4,"field":"location","pred":"Zielona Góra","gold":"Zielona Góra","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":5,"field":"person","pred":"Robert Lewandowski","gold":"Robert Lewandowski","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":5,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":5,"field":"location","pred":"Kielce","gold":"Kielce","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":6,"field":"person","pred":"Anna Kowalska","gold":"Anna Kowalska","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":6,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":6,"field":"location","pred":"Zakopane","gold":"Zakopane","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":7,"field":"person","pred":"Delegacja","gold":null,"ok":false,"error_type":"HALLUCINATION"}
+{"model":"gemma3:1b","variant":"lemma","case":7,"field":"organization","pred":"Uniwersytet Marii Curie-Skłodowskiej","gold":"Uniwersytet Marii Curie-Skłodowskiej","ok":true,"error_type":"OK"}
+{"model":"gemma3:1b","variant":"lemma","case":7,"field":"location","pred":"Katowice","gold":"Katowice","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"literal","case":0,"field":"person","pred":"Marii Skłodowskiej-Curie","gold":"Marii Skłodowskiej-Curie","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":0,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":0,"field":"location","pred":"Paryżu","gold":"Paryżu","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":1,"field":"person","pred":"Adam Małysz","gold":"Adam Małysz","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":1,"field":"organization","pred":"Polski Związek Narciarski","gold":"Polskiego Związku Narciarskiego","ok":false,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":1,"field":"location","pred":"Gdańsk","gold":"Gdańska","ok":false,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":2,"field":"person","pred":"Prezes Orlenu","gold":null,"ok":false,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":2,"field":"organization","pred":"Orlen","gold":"Orlenu","ok":false,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":2,"field":"location","pred":"Płocku","gold":"Płocku","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":3,"field":"person","pred":"Januszowi Gajosowi","gold":"Januszowi Gajosowi","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":3,"field":"organization","pred":"Teatrze Narodowym","gold":"Teatrze Narodowym","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":3,"field":"location","pred":"Warszawie","gold":"Warszawie","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":4,"field":"person","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":4,"field":"organization","pred":"Polskich Kolei Państwowych","gold":"Polskich Kolei Państwowych","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":4,"field":"location","pred":"Zielonej Górze","gold":"Zielonej Górze","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":5,"field":"person","pred":"Roberta Lewandowskiego","gold":"Roberta Lewandowskiego","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":5,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":5,"field":"location","pred":"Kielc","gold":"Kielc","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":6,"field":"person","pred":"Annę Kowalską","gold":"Annę Kowalską","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":6,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":6,"field":"location","pred":"Zakopanego","gold":"Zakopanego","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":7,"field":"person","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":7,"field":"organization","pred":"Uniwersytetu Marii Curie-Skłodowskiej","gold":"Uniwersytetu Marii Curie-Skłodowskiej","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"literal","case":7,"field":"location","pred":"Katowice","gold":"Katowice","ok":true,"error_type":null}
+{"model":"gemma3:4b","variant":"lemma","case":0,"field":"person","pred":"Maria Skłodowska-Curie","gold":"Maria Skłodowska-Curie","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":0,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":0,"field":"location","pred":"Paryż","gold":"Paryż","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":1,"field":"person","pred":"Adam Małysz","gold":"Adam Małysz","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":1,"field":"organization","pred":"Polski Związek Narciarski","gold":"Polski Związek Narciarski","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":1,"field":"location","pred":"Gdańsk","gold":"Gdańsk","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":2,"field":"person","pred":"Prezes","gold":null,"ok":false,"error_type":"HALLUCINATION"}
+{"model":"gemma3:4b","variant":"lemma","case":2,"field":"organization","pred":"Orlen","gold":"Orlen","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":2,"field":"location","pred":"Płock","gold":"Płock","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":3,"field":"person","pred":"Janusz Gajos","gold":"Janusz Gajos","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":3,"field":"organization","pred":"Teatr Narodowy","gold":"Teatr Narodowy","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":3,"field":"location","pred":"Warszawa","gold":"Warszawa","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":4,"field":"person","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":4,"field":"organization","pred":"Polskie Koleje Państwowe","gold":"Polskie Koleje Państwowe","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":4,"field":"location","pred":"Zielona Góra","gold":"Zielona Góra","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":5,"field":"person","pred":"Robert Lewandowski","gold":"Robert Lewandowski","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":5,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":5,"field":"location","pred":"Kielce","gold":"Kielce","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":6,"field":"person","pred":"Anna Kowalska","gold":"Anna Kowalska","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":6,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":6,"field":"location","pred":"Zakopane","gold":"Zakopane","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b","variant":"lemma","case":7,"field":"person","pred":"Uniwersytet Maria Curie-Skłodowska","gold":null,"ok":false,"error_type":"HALLUCINATION"}
+{"model":"gemma3:4b","variant":"lemma","case":7,"field":"organization","pred":null,"gold":"Uniwersytet Marii Curie-Skłodowskiej","ok":false,"error_type":"MISSING"}
+{"model":"gemma3:4b","variant":"lemma","case":7,"field":"location","pred":"Katowice","gold":"Katowice","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":0,"field":"person","pred":"Marii Skłodowskiej-Curie","gold":"Marii Skłodowskiej-Curie","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":0,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":0,"field":"location","pred":"Paryżu","gold":"Paryżu","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":1,"field":"person","pred":"Adam Małysz","gold":"Adam Małysz","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":1,"field":"organization","pred":"Polski Związek Narciarski","gold":"Polskiego Związku Narciarskiego","ok":false,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":1,"field":"location","pred":"Gdańsk","gold":"Gdańska","ok":false,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":2,"field":"person","pred":"Prezes Orlenu","gold":null,"ok":false,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":2,"field":"organization","pred":"Orlen","gold":"Orlenu","ok":false,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":2,"field":"location","pred":"Płocku","gold":"Płocku","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":3,"field":"person","pred":"Januszowi Gajosowi","gold":"Januszowi Gajosowi","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":3,"field":"organization","pred":"Teatrze Narodowym","gold":"Teatrze Narodowym","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":3,"field":"location","pred":"Warszawie","gold":"Warszawie","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":4,"field":"person","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":4,"field":"organization","pred":"Polskie Koleje Państwowe","gold":"Polskich Kolei Państwowych","ok":false,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":4,"field":"location","pred":"Zielona Góra","gold":"Zielonej Górze","ok":false,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":5,"field":"person","pred":"Roberta Lewandowskiego","gold":"Roberta Lewandowskiego","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":5,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":5,"field":"location","pred":"Kielc","gold":"Kielc","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":6,"field":"person","pred":"Annę Kowalską","gold":"Annę Kowalską","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":6,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":6,"field":"location","pred":"Zakopanego","gold":"Zakopanego","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":7,"field":"person","pred":null,"gold":null,"ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":7,"field":"organization","pred":"Uniwersytet Marii Curie-Skłodowskiej","gold":"Uniwersytetu Marii Curie-Skłodowskiej","ok":false,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"literal","case":7,"field":"location","pred":"Katowice","gold":"Katowice","ok":true,"error_type":null}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":0,"field":"person","pred":"Maria Skłodowska-Curie","gold":"Maria Skłodowska-Curie","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":0,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":0,"field":"location","pred":"Paryż","gold":"Paryż","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":1,"field":"person","pred":"Adam Małysz","gold":"Adam Małysz","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":1,"field":"organization","pred":"Polski Związek Narciarski","gold":"Polski Związek Narciarski","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":1,"field":"location","pred":"Gdańsk","gold":"Gdańsk","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":2,"field":"person","pred":"Prezes","gold":null,"ok":false,"error_type":"HALLUCINATION"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":2,"field":"organization","pred":"Orlen","gold":"Orlen","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":2,"field":"location","pred":"Płock","gold":"Płock","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":3,"field":"person","pred":"Janusz Gajos","gold":"Janusz Gajos","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":3,"field":"organization","pred":"Teatr Narodowy","gold":"Teatr Narodowy","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":3,"field":"location","pred":"Warszawa","gold":"Warszawa","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":4,"field":"person","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":4,"field":"organization","pred":"Polskie Koleje Państwowe","gold":"Polskie Koleje Państwowe","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":4,"field":"location","pred":"Zielona Góra","gold":"Zielona Góra","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":5,"field":"person","pred":"Lewandowski","gold":"Robert Lewandowski","ok":false,"error_type":"WRONG_FORM"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":5,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":5,"field":"location","pred":"Kielce","gold":"Kielce","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":6,"field":"person","pred":"Anna Kowalska","gold":"Anna Kowalska","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":6,"field":"organization","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":6,"field":"location","pred":"Zakopane","gold":"Zakopane","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":7,"field":"person","pred":null,"gold":null,"ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":7,"field":"organization","pred":"Uniwersytet Marii Curie-Skłodowskiej","gold":"Uniwersytet Marii Curie-Skłodowskiej","ok":true,"error_type":"OK"}
+{"model":"gemma3:4b-it-q8_0","variant":"lemma","case":7,"field":"location","pred":"Katowice","gold":"Katowice","ok":true,"error_type":"OK"}
